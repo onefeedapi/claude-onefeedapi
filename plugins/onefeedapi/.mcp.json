@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "onefeedapi": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@onefeedapi/mcp@0.1.1"
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "onefeedapi-connectors",
+  "metadata": {
+    "description": "Price inspection and public social research with OneFeedAPI"
+  },
+  "owner": {
+    "name": "OneFeedAPI"
+  },
+  "plugins": [
+    {
+      "name": "onefeedapi",
+      "source": "./plugins/onefeedapi",
+      "description": "Inspect social data APIs and prices. Research public posts with approval and a USD ceiling."
+    }
+  ]
+}

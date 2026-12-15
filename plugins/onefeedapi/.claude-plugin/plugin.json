@@ -1,0 +1,10 @@
+{
+  "name": "onefeedapi",
+  "version": "0.1.0",
+  "description": "Inspect social data APIs and prices. Research public posts with approval and a USD ceiling.",
+  "author": {
+    "name": "OneFeedAPI"
+  },
+  "homepage": "https://onefeedapi.com/mcp/",
+  "repository": "https://github.com/onefeedapi/claude-onefeedapi"
+}
