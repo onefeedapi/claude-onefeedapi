@@ -28,7 +28,7 @@ Try without credentials
 
 > 只查抖音热榜的参数和单页限价，不执行付费请求。
 
-Keep ONEFEED_API_KEY unset for discovery. Live operations require a dedicated restricted key in the MCP process environment. Never paste secrets into a prompt. Queries go to OneFeedAPI. Empty results and some failures can incur charges. Prompt instructions alone cannot enforce budgets. Keep tool approvals enabled and check receipts before retrying.
+Keep ONEFEED_API_KEY unset for discovery. Live operations require a dedicated restricted key in the MCP process environment. Never paste secrets into a prompt. Queries go to OneFeedAPI. Successful empty pages may use credits. Failed requests are free. Prompt instructions alone cannot enforce budgets. Keep tool approvals enabled and check receipts before retrying.
 
 [Setup and pricing](https://onefeedapi.com/mcp/?utm_source=github&utm_medium=referral&utm_campaign=claude) · [API documentation](https://onefeedapi.com/docs/) · support@onefeedapi.com
 
